@@ -98,11 +98,11 @@ My goal for this project is to learn more about designing a social and mobile de
 I want to understand what is social mobile computing in depth. In addition, I want to improve my skills of the group communications. I trust that if a individual knows how to collaborate with others, he/she will be very close with success. meanwhile , I want to improve my programming skill on the real project building. 
 
 (Murray Goebel)
-
+In this project I hope to learn more and improve my skills in gathering information and requirements from future users. In particular I would like to conduct better interviews than I have in the past. From a technical perspective I am excited to do more group projects using GitHub, I have limited experience in using it in a team scenario and I hope to use it effectively in a way that works well for both the team and myself. 
 
 
 (Richard Pan) 
-
+My goal for this project is to learn designing and developing a mobile based device as most projects I did before were based on web. My strength is front-end developing and prototype making but I have relatively weak stills on back-end side, thus, I will improve the skills in the development of the project. Also, there are a couple of things new for me in the project, such as real time geolocation and AR technique and I would like to learn these.
 
 
 ### Score Analysis: <br>
