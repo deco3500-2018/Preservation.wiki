@@ -1,10 +1,10 @@
 
-Introduction: <br>
+### Introduction: <br>
 Our project aims to be an application that promotes awareness about local history and culture to both tourists and locals. The main function of the app would be to allow users to look up information of the history and culture of the country they have selected. Those information can be historical events such as battles or ceremonial events. There is also a function where if the user is near a location where those events happened, they would get a notification that would direct them to that information.
 Given enough time, we would like to implement extra features such as AR interactions through the device mentioned to make it more interactive and not just another wiki clone. We believe that what we are trying to make will change how other people view their own history and culture and express more interest in learning and preserving them.
 <br><br>
 
-Domain/Problem Space: <br>
+### Domain/Problem Space: <br>
 Although mobile learning technologies are widely regarded as holding great potential for applications in education and tourism given the ubiquitous nature of mobile phones, studies have found that these new and innovative learning systems are often discontinued after a short time (Al-Emran, Mezhuyev, & Kamaludin, 2018).  
 
 There are several important implications to consider from the research in the exploration of this design space.   For example, research by Fatima, J., Ghandforoush, P., Khan, M., & Mascio, R. (2018) found that the trait of innovativeness is an important predictor in the adoption of mobile learning technology.  Their findings indicate that the identification and segmentation of this target market, as early adopters of new forms of mobile learning applications in the tourism industry, was an important precursor for wider adoption.  
@@ -16,7 +16,7 @@ Researching similar applications in the problem space, we found a number of exam
 However, we must understand first what context is to reach an understanding of the design opportunities surrounding context awareness. Context awareness describes applications that use information about the physical and social world to assist users with services and information (Pashtan, R. Blattler, A. Heusser, P. Scheuermann, 2003).   Dourish (2004) argues that context is relational and dynamic rather than stable.  Context emerges from the interactions of people and is therefore inseparable from their activity.  Context is about relevance of information, which differs between users. 
 
 
-Design Opportunity / Concept: <br>
+### Design Opportunity / Concept: <br>
 Based on our research, we theorise that a location based device for tourism that is context aware by exploiting the potential of social media or user interaction, may be perceived as more useful, relevant, produce higher quality information, and expand in use from the social influence of peers, starting with early adopters and innovators.  This may lead to higher rates of continuation.
 
 Dourish (2004, p.7) suggests that “the major design opportunity concerns not use of predefined context within a ubiquitous computing system, but rather how can ubiquitous computing support the process by which context is continually manifest, defined, negotiated and shared”.   Relating this idea of context arising from interaction rather than stable variables to our problems space, it is hypothesised that tourists from similar cultures and backgrounds may find it useful to share information when they are visiting a new place.  For example the device may prioritise certain information posts by users based on their patterns of activity and interaction with similar users.  
@@ -60,7 +60,7 @@ Our proposal aims to gain further insight into this problem space and develop a 
 
 
 
-Plan of Work: <br>
+### Plan of Work: <br>
 Week 7
 	Team Contract, Concept Proposal, and Introduction Presentation due
 Week 8
@@ -86,7 +86,7 @@ Week 12
 Week 13
 	Prototype Showcase
 
-Team: <br>
+### Team:
 (Lee Chee Hao)
 My goal for this project would be to learn and maybe help the team more in terms of the back-end part when building the prototype as I am confident in my skills when it comes to designing the system’s interface and making wireframes and low and high fidelity prototypes, our team has expressed interest in trying to implement AR in what we are building so that is something that I am keen to learn more about by the end of the project.
 
@@ -104,16 +104,22 @@ I want to understand what is social mobile computing in depth. In addition, I wa
 (Richard Pan) 
 
 
-<br>
-Score Analysis: <br>
+
+### Score Analysis: <br>
+
 **Strengths** <br>
-Within the team there is a variety of experience and talent that can be used to make the project a success. Having a very international team allows for the melding of the different experiences and backgrounds to assist in creating an optimal solution meeting the required needs. Team Preservation has members with a variety of technical skills who can all give creative input. Mobile app development and 3D design are 2 important skills that will come into use. In addition to these skills a number of the members are experienced in user research, including conducting interviews and questionnaires. All of the team has an open mind and will be able to work well with critical and effective discussion. Since the focus will be on Brisbane, the Queensland State Archives and Brisbane City Council Libraries will be excellent resources containing a wide variety of resources in different mediums. <br>
+Within the team there is a variety of experience and talent that can be used to make the project a success. Having a very international team allows for the melding of the different experiences and backgrounds to assist in creating an optimal solution meeting the required needs. Team Preservation has members with a variety of technical skills who can all give creative input. Mobile app development and 3D design are 2 important skills that will come into use. In addition to these skills a number of the members are experienced in user research, including conducting interviews and questionnaires. All of the team has an open mind and will be able to work well with critical and effective discussion. Since the focus will be on Brisbane, the Queensland State Archives and Brisbane City Council Libraries will be excellent resources containing a wide variety of resources in different mediums. 
+
 **Challenges** <br>
-The size of the team could present a challenge as the project progresses into the prototyping phase. A team of this size requires constant communication and updates to keep everyone on the same page throughout the projects prototyping phase. In general a communication breakdown will have the biggest negative impact on the team by having people doing either redundant work, or not working to achieve team goals. In the domain effectively condensing data down to a digestible format will be a major challenge. Having to pull information from multiple sources and distill it to what the project requires will require critical thinking and understanding of each topic to ensure that it isn’t incorrectly represented. <br> **Options** <br>
+The size of the team could present a challenge as the project progresses into the prototyping phase. A team of this size requires constant communication and updates to keep everyone on the same page throughout the projects prototyping phase. In general a communication breakdown will have the biggest negative impact on the team by having people doing either redundant work, or not working to achieve team goals. In the domain effectively condensing data down to a digestible format will be a major challenge. Having to pull information from multiple sources and distill it to what the project requires will require critical thinking and understanding of each topic to ensure that it isn’t incorrectly represented. 
+
+**Options** <br>
 There are a couple of opportunities of our project. Firstly, the target users of the project are both tourists and locals which are huge groups. Our product will be a good choice for these users who desire to learn the historical locations and culture. Also, the product can always be up-to-date as active users can upload photos they take and new event descriptions for the location or building. Project workload will be a primary for our prototype development. At the end of semester, there are often many assignments of courses meet the deadline, so team members may not fully involved in the prototype development. Therefore, we are going to develop a viable MVP and reach it a week before the final delivery of deadline, so that we can have enough time to conduct testing and implement additional functionality (such as AR in our project). 
-<br> **Responses** <br>
+
+**Responses** <br>
 The team can get responses from stakeholders. There are several tourism applications have already had some features we are going to develop. However, our product need to focus more on history changes over time and educating rather than going too far on tour guide. Also, the product will have social contact elements, users will be able to upload photos of new event happen in a location which make users can witness and participate history. It will not only improve users awareness of history and culture, but also provide an electronic memoir for them.
-<br> **Effectiveness** <br>
+
+**Effectiveness** <br>
 The team believes that we would be able to effectively utilize all the research data that we have gathered and create something with the aim of achieving maximum effectiveness. We will try our best to make it so that the information provided to the user will be as relevant as possible so that the users will not feel frustrated when using our system. We will also consider the fluidity of the system by making it easy for the users to navigate through each screens with ease with no irrelevant/ repeating steps.
 
 
@@ -121,18 +127,7 @@ The team believes that we would be able to effectively utilize all the research 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-References 
+<br> References: <br>
 Australian Bureau of Statistics 2018, ‘Overseas Arrivals and Departures, Australia, Jun 2018’, viewed 4 September 2018, http://www.abs.gov.au/ausstats/abs@.nsf/0/568BCE24A5E5CEC5CA257774001ABE30?Opendocument#
 
 
