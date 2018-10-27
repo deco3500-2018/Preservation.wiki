@@ -1,4 +1,38 @@
 Put our achievement here.
+## Introduction ##
+Our app aims to promote awareness about local history and culture to both tourists and locals. The main function of the app is to allow users to look up information of structures related to the history and culture of the country they have selected. The application features a map that shows markers of the location of the structures we have on our list. It also features the ability to direct users from their current location to any of the markers they have chosen. The most unique feature that you will find when using the app is the AR function, which shows an overlay of what the structure/location looked like back in the day over what your camera is pointing at. We hope that this will enhance the users’ experience when they travel to these locations in a way they’ve never felt before.
+
+## Problem Space ##
+Often times when people go on tours, they would be brought to historical places by their travel agent/tour guide. However, people who go on vacation without tours do not have a chance to visit these interesting places as they would have no prior knowledge about them and these locations normally do not appear in travel recommendations. 
+
+In addition to that, people who have visited these unique places tend to easily forget about them once they have finished their trip. As there aren’t many websites or travel companies that recommend these locations, sooner or later, these places will be forgotten or not be paid any attention that they might get demolished or vandalised. Therefore, we are trying to preserve the history and culture of these locations/structures by creating an app that recommend users to visit these locations while providing a unique experience found nowhere else.
+
+According to the Australian Bureau of Statistics, it was reported that the number of visitors in June 2018 has seen an increased growth of 3.1% compared to June 2017. Based on interviews we’ve conducted with travellers from all over the world, only a few interviewees remember information/stories related to the history and culture of the places they’ve visited. This makes the preservation of history and culture ever more important as more and more people are travelling around the world but the history and culture of most countries are being forgotten.
+
+## Solution ##
+The solution that we are proposing is an app that acts as an archive that stores information about structures and events related to the history and culture of each country. This way, travellers will have an app that would recommend places that they normally wouldn’t visit that are culturally rich. However, what we are building is not just another wiki clone, we will be enhancing the user experience adding functions to plan out the best journey for them to visit all the places they have selected on the map. On top of that, we are offering a unique AR experience that lets the users feel like they have travelled back into the past by showing them an image or video of the location/structure from the past overlaying the scenery of the current location. With this app, we hope to spread awareness about the importance of preservation of history and culture of each country and make these travellers’ experience even more memorable. 
+
+## Design process ##
+**Domain research (week 7)**
+* Confirmed our problem space through academic research.
+* Confirm target audience and brainstorm interview questions
+
+**Concept making (week 8)**
+* Brainstorm concept for prototype
+* Conduct interview and compile results
+
+**Low fidelity prototype (week 9)**
+* Low fidelity prototype was used for stand up session and digital prototype creation.
+
+**Reiterate (week 10)**
+Changed ideas based on tutor feedback to focus on specific content
+Brainstorm on content type to be archived and shown
+Created AR prototype for standup on week 11
+
+**High fidelity prototype (week 11)**
+* Basic interface layout of application created 
+* Collected user feedback to help us to evaluate our prototype.
+* Make changes based on feedback
 
 ## Interview Questions ##
 * How frequently do you travel to new places?
