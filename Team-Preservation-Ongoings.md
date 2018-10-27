@@ -25,16 +25,16 @@ The solution that we are proposing is an app that acts as an archive that stores
 * Low fidelity prototype was used for stand up session and digital prototype creation.
 
 **Reiterate (week 10)**
-Changed ideas based on tutor feedback to focus on specific content
-Brainstorm on content type to be archived and shown
-Created AR prototype for standup on week 11
+* Changed ideas based on tutor feedback to focus on specific content
+* Brainstorm on content type to be archived and shown
+* Created AR prototype for standup on week 11
 
 **High fidelity prototype (week 11)**
 * Basic interface layout of application created 
 * Collected user feedback to help us to evaluate our prototype.
 * Make changes based on feedback
 
-## Interview Questions ##
+## Interview ##
 * How frequently do you travel to new places?
 * How do you normally get information? (eg. Information Centres, Tours, Previous research before  arriving, just    exploring the city)
 * Do you plan your trip with places that you want to go prior to arriving?Do you wish you could find out more about the history of places you visit? What stops you?
@@ -45,3 +45,35 @@ Created AR prototype for standup on week 11
 * What functions they want for an app to help them during their trip? (except translation)
 * Can you recall any memory of (those) countries’ historical culture or any stories from said country?
 * Most memorable location of another country?
+
+**Interview result**
+* Part A https://docs.google.com/document/d/17i5rJKkXN-_57KGSl5Ga2aISEgCgUTZJa4340MX9xwU/edit?usp=sharing
+* Part B https://docs.google.com/document/d/1Jr0OQKJTzRmTzTvPQ-yHsGogws2F19SZuveXVN4vsok/edit?usp=sharing
+
+**What did we learn**
+
+About 70- 80% of respondents got their information online or from friends who had visited the area. 
+Most people planned ahead, but allowed some flexibility in travel options. 
+Many people used public transport, buses, trains etc to get around while travelling.
+About a third were interested in history culture, but most  others were mainly interested in information about food, shopping, accommodation, places to visit, and tips from local people.
+
+Some Quotes:
+Interviewees expressed an interest in new features such as social sharing  of travel  information on a device :
+* “The information will just pop up and you can kinda share the information with your friends.  Not like Tripadvisor where you have to write a whole review, just short social  posts like “I found this cheap restaurant.”.  Social sharing and a map component.”
+* “Reviews from real people. Also list of actions “not-to-do”. For example, don’t drink unfiltered water in India. “
+
+Few respondents used formal guided tours but they were interested in a more authentic experience or information about from real locals 
+* “How the locals live normally, what they do everyday, what they value.  What they eat,   how they live”   - Ofi
+* “I always try to get tour packages that involves going to iconic/historical locations or aboriginal villages to learn more about the history and culture that you normally wouldn’t even know of” - Chua
+They wanted information from real people without commercial interests.
+* “Tips about the place from real people.” - Emma   
+
+
+## User experience requirement ##
+* “I want the ability to quickly share photos and short posts about a place easily with others in my social network”
+* “I want tips from real people like locals and other similar users that tell me about interesting places, good deals, and the culture and history of the location”
+* “I want a map that tells me where I am and how to get to interesting locations that have been recommended by other real users or locals
+
+
+
+
