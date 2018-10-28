@@ -12,27 +12,6 @@ According to the Australian Bureau of Statistics, it was reported that the numbe
 ## Solution ##
 The solution that we are proposing is an app that acts as an archive that stores information about structures and events related to the history and culture of each country. This way, travellers will have an app that would recommend places that they normally wouldn’t visit that are culturally rich. However, what we are building is not just another wiki clone, we will be enhancing the user experience adding functions to plan out the best journey for them to visit all the places they have selected on the map. On top of that, we are offering a unique AR experience that lets the users feel like they have travelled back into the past by showing them an image or video of the location/structure from the past overlaying the scenery of the current location. With this app, we hope to spread awareness about the importance of preservation of history and culture of each country and make these travellers’ experience even more memorable. 
 
-## Design process ##
-**Domain research (week 7)**
-* Confirmed our problem space through academic research.
-* Confirm target audience and brainstorm interview questions
-
-**Concept making (week 8)**
-* Brainstorm concept for prototype
-* Conduct interview and compile results
-
-**Low fidelity prototype (week 9)**
-* Low fidelity prototype was used for stand up session and digital prototype creation.
-
-**Reiterate (week 10)**
-* Changed ideas based on tutor feedback to focus on specific content
-* Brainstorm on content type to be archived and shown
-* Created AR prototype for standup on week 11
-
-**High fidelity prototype (week 11)**
-* Basic interface layout of application created 
-* Collected user feedback to help us to evaluate our prototype.
-* Make changes based on feedback
 
 ## Interview ##
 * How frequently do you travel to new places?
