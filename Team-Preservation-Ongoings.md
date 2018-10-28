@@ -58,6 +58,19 @@ They wanted information from real people without commercial interests.
 ## Story board ##
 ![](https://github.com/deco3500-2018/Preservation/blob/master/Storybord%402x.png)
 
-## The paper prototype ##
+## Task Flow ##
+* Step 1. User opens the app
+*  Step 2  User can selects one of locations to continue.
+*  Step 3  The descriptions of selected location will be displayed on screen. If AR is available for this location, user can see a small camera icon.
+*  Step 4 (option 1) go to comment section by tapping the “comment” button.
+     (option 2) Tapping camera icon to start the AR narrative. User also can comment on screen.
+* Step 5 User can share this location to friends.
+
+**Task flow of map**
+*  Step 1 User can tap the menu icon which can be found at the top-right of screen.
+*  Step 2 User taps the “Map” button (we have stored popular locations AR files in the system. The marked places support AR narrative.). User’s location will be synchronized on screen.
+*  Step 3 User select which location they want to visit to plan the route 
+* Alternative step 4 User can tap the “Camera” button to start the AR experience
+
 
 
