@@ -55,6 +55,5 @@ They wanted information from real people without commercial interests.
 * “I want tips from real people like locals and other similar users that tell me about interesting places, good deals, and the culture and history of the location”
 * “I want a map that tells me where I am and how to get to interesting locations that have been recommended by other real users or locals
 
-## Story broad ##
-
-
+## Story board ##
+![](https://github.com/deco3500-2018/Preservation/blob/master/Storybord%402x.png)
