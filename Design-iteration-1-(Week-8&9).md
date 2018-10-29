@@ -1,4 +1,3 @@
-Put our achievement here.
 ## Introduction ##
 Our app aims to promote awareness about local history and culture to both tourists and locals. The main function of the app is to allow users to look up information of structures related to the history and culture of the country they have selected. The application features a map that shows markers of the location of the structures we have on our list. It also features the ability to direct users from their current location to any of the markers they have chosen. The most unique feature that you will find when using the app is the AR function, which shows an overlay of what the structure/location looked like back in the day over what your camera is pointing at. We hope that this will enhance the users’ experience when they travel to these locations in a way they’ve never felt before.
 
