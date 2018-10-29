@@ -24,8 +24,8 @@ The solution that we are proposing is an app that acts as an archive that stores
 * Can you recall any memory of (those) countries’ historical culture or any stories from said country?
 * Most memorable location of another country?
 
-**Interview result**
-Results: <a href="https://docs.google.com/document/d/1Jr0OQKJTzRmTzTvPQ-yHsGogws2F19SZuveXVN4vsok/edit?usp=sharing">Link</a>
+**Interview result** <br>
+Raw responses: <a href="https://docs.google.com/document/d/1Jr0OQKJTzRmTzTvPQ-yHsGogws2F19SZuveXVN4vsok/edit?usp=sharing">Link</a>
 
 **What did we learn**
 
