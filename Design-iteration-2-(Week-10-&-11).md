@@ -2,4 +2,3 @@
 <img src="https://github.com/deco3500-2018/Preservation/blob/master/protoio_Prototype1/6%20-%20Map%20Screen.png" width="250" height="50%"/> 
 <img src="https://github.com/deco3500-2018/Preservation/blob/master/protoio_Prototype1/2%20-%20Map%20Screen.png" width="250" height="50%" />
 <img src="https://github.com/deco3500-2018/Preservation/blob/master/protoio_Prototype1/3%20-%20Map%20Screen.png" width="250" height="50%" /> <br>
-Screens 1 > 2 > 3
