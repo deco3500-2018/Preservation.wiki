@@ -25,10 +25,7 @@ The solution that we are proposing is an app that acts as an archive that stores
 * Most memorable location of another country?
 
 **Interview result**
-* Part A 
-https://docs.google.com/document/d/17i5rJKkXN-_57KGSl5Ga2aISEgCgUTZJa4340MX9xwU/edit?usp=sharing
-* Part B 
-https://docs.google.com/document/d/1Jr0OQKJTzRmTzTvPQ-yHsGogws2F19SZuveXVN4vsok/edit?usp=sharing
+Results: <a href="https://docs.google.com/document/d/1Jr0OQKJTzRmTzTvPQ-yHsGogws2F19SZuveXVN4vsok/edit?usp=sharing">Link</a>
 
 **What did we learn**
 
