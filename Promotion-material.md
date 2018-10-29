@@ -1,5 +1,7 @@
 **Story board**
 
+![](https://github.com/deco3500-2018/Preservation/blob/master/Storybord%402x.png)
+
 
 
 
