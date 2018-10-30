@@ -8,8 +8,6 @@ User 3: He felt it could be a good educational application for users. The AR pro
 
 User 4: He thought the AR narrative is a good media to display the history of Brisbane.
 
-Based on user feedback AR narrative is the highlight element of our prototype. No-one felt that we need to modify or recap any elements of AR. In next step, we can add more conceptual elements into this part.
-
 ## Question 2: Do you think anything need to be improved? ##
 
 User 1 : N/A
