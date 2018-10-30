@@ -1,26 +1,21 @@
-**What is your favourite aspect of this our prototype?**
+## Question 1: What is your favorite aspect of this our prototype? ##
 
-The useful gains from user test
-Users think that our concept is interesting. Especially, the AR narrative. 
+User 1: She said that if this is a real product, she may spend whole day at Brisbane city. She really like the AR. 
 
-Ingrid is oversea student from China. She said that if this is a real product, I will spend whole day at   Brisbane city. I like the AR. I am transported back in time.” 
+User 2: He mentioned that it is a unique design. Not only it provide a interesting way to discover the city, but also giving specific guides to help users finding the famous place in Brisbane city.
 
-John is another Chinese student. He mentioned that it is a unique design which he has never seen. Not only it provide a interesting way to discover the city, but also giving specific guides to help me finding the famous place in Brisbane city.
+User 3: He felt it could be a good educational application for users. The AR provided a more interested way in education than textbook.
 
-James is a local Australian. He felt that this application changed his views about the educational direction application. History textbook should be replaced by this AR Brisbane.
-
-Kelvin is a international student from china. He thought the AR narrative is a brilliant media to display the history of Brisbane.
+User 4: He thought the AR narrative is a good media to display the history of Brisbane.
 
 Based on user feedback AR narrative is the highlight element of our prototype. No-one felt that we need to modify or recap any elements of AR. In next step, we can add more conceptual elements into this part.
 
-**Do you think any thing need to be improved?**
+## Question 2: Do you think anything need to be improved? ##
 
-Kelvin said that the user interface provided a poor navigation system. He must try each button to identify the functionalities. 
+User 1 : N/A
 
-John suggested that we should improve the consistence between each parts. He felt AR is cool, but he did not know the functionalities of the application.
+User 2: The user interface provided a poor navigation system. He must try each button to identify the functionalities. 
 
-James said that we could improve the detail level of description page. Because, this information is the same with AR narrative. The AR narrative can attract people to learn history. description page should provide information in depth.
+User 3: The consistency could be improved between each parts. He felt AR is cool, but he did not know the functionalities of the application.
 
-The new tasks for our team should be that firstly, redesigns the navigation system. we could use icons and horizontal navigation bar to guide user play around with our application. Secondly, we should gather more information to enrich the detail level.
-
-
+User 4: Description pages could be more detailed.
