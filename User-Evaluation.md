@@ -10,3 +10,5 @@ John is another Chinese student. He mentioned that it is a unique design which h
 James is a local Australian. He felt that this application changed his views about the educational direction application. History textbook should be replaced by this AR Brisbane.
 
 Kelvin is a international student from china. He thought the AR narrative is a brilliant media to display the history of Brisbane.
+
+**Did any operation let you feel uncomfortable?**
